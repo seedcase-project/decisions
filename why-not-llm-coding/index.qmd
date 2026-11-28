@@ -1,12 +1,12 @@
 ---
-title: "Why to not use LLM coding assistants"
+title: "Why to not use (cloud-based) LLM coding assistants"
 description: |
   It's difficult to avoid reading, hearing, or seeing something directly or
   indirectly referring to AI, LLMs, coding assistants, and AI agents. There is
-  enough information about it for us to decide formally whether we want to use it or not. This post
-  describes why, at least at the organisation level, we will not use LLM
-  coding assistants.
-date: "2026-08-31"
+  enough information about it for us to decide formally whether we want to use
+  it or not. This post describes why, at least at the organisation level, we
+  will not use (cloud-based) LLM coding assistants.
+date: "2026-11-28"
 categories:
   - develop
   - workflow
@@ -21,17 +21,20 @@ whether to use it to see how others use it and hear about their experiences with
 it. We also tested out some tools, like Claude Code and GitHub Copilot, to see
 how they worked. So, the question becomes:
 
-*Should we use LLM coding assistants and agents in our work, at least the
-organizational/group level?*
+*Should we use (cloud-based) LLM coding assistants and agents in our work, at
+least at the organizational/group level?*
 
 ## Decision drivers
 
 This post is a bit different from other posts that compare tools. In this case,
-it is between using AI (LLMs, coding assistants, agents) or not using it. So,
-our decision drivers are a bit different. Our drivers here are broader and more
-focused on our [design philosophies](https://design.seedcase-project.org).
-Whether we use it depends on these drivers. For us to decide on using AI for
-coding, it must:
+it is between using AI (LLMs, coding assistants, agents) or not using it. And
+specifically, it is about using LLMs from cloud-based providers, such as Google,
+Anthropic, or OpenAI. This is not a decision on using local LLM models, which
+are (at the time of this post) less commonly used and not as well described on
+how to set up and use. So, our decision drivers are a bit different. Our drivers
+here are broader and more focused on our [design
+philosophies](https://design.seedcase-project.org). Whether we use it depends on
+these drivers. For us to decide on using cloud-based AI for coding, it must:
 
 - Enhance and develop our expertise, skill, and knowledge.
 - Enable members to better understand the codebase of software.
@@ -69,8 +72,8 @@ drawbacks for each option.
 
 ### Development of expertise in the group members
 
-Depends heavily on how it is used and the way it is used determines how it
-contributes to humans' professional development.
+This depends heavily on how it is used and the way it is used that determines
+how it contributes to humans' professional development.
 
 ::: {.columns}
 ::::: {.column}
@@ -80,7 +83,8 @@ contributes to humans' professional development.
   coding assistant help with explaining and learning about some programming
   concepts
 - The nature of these assistants, especially agents, means you develop more
-  management skills, which can be useful.
+  management and reviewing skills, which can be useful for some people and in
+  certain situations.
 :::::
 ::::: {.column}
 #### Drawbacks
@@ -92,12 +96,15 @@ contributes to humans' professional development.
   and have forgotten many of their skills. A simple internet search for "AI made
   me forget how to code" reveals the large discourse around this topic.
 - The nature of these assistants, especially agents, means you develop more task
-  management skills rather than software engineering skills, which is **not**
-  useful if you want to develop your software engineering skills.
+  management skills rather than software engineering and design skills, which is
+  **not** useful if you want to develop your software engineering skills.
 - Learning and developing expertise in a domain requires substantial mental
   effort and time actually using the skills while being in the domain. Using
   assistants can remove that opportunity either fully by completely outsourcing
   the task or partially by moving the human further from the domain.
+- Because of the speed of generating code, humans end up doing much more
+  reviewing than coding. And reviewing code, either from an AI agent or from
+  another human, is a different skill set.
 :::::
 :::
 
@@ -122,10 +129,10 @@ Geopolitics dominate this category.
   example, US law is still fairly unregulated with how tech companies use
   personal data, and GDPR doesn't yet fully regulate how EU data is sent to the
   US.
-- Recently, the US government forced Anthropic (US AI tech company) to ban use
-  of one of its models by non-US citizens, *including outside of the US*. This
-  shows that the use of these tools could be removed without us being able to do
-  anything about it.
+- Within this year (2026), the US government forced Anthropic (US AI tech
+  company) to ban use of one of its models by non-US citizens, *including
+  outside of the US*. This shows that the use of these tools could be removed
+  without us being able to do anything about it.
 - Code generated from AI has been trained on copyrighted material (there are
   [many legal cases](https://ailawsuittracker.com/ai-copyright-lawsuits/)
   ongoing for this). This means that any code that is generated by an AI tool
@@ -133,6 +140,15 @@ Geopolitics dominate this category.
   could go back and be used elsewhere. This removes ownership and control over
   what happens to our code without us being aware of what is or isn't being
   used.
+- Because the ["harness"](https://en.wikipedia.org/wiki/Agent_harness) and
+  infrastructure around a model in cloud-based/company built AI agent solutions
+  are propriety (e.g. Claude Code), it's extremely difficult to determine how
+  much of a user's prompt gets modified or changed by the software. For example,
+  [some users have reported Claude blocks reverse engineering
+  prompts](https://www.xda-developers.com/users-report-that-anthropic-blocked-claude-from-reverse-engineering-tvs/).
+  This lack of transparency means you give up substantial control to how an AI
+  agent performs its tasks to the policies of another company or to another
+  country's laws.
 :::::
 :::
 
@@ -162,8 +178,8 @@ productivity gain yet.
   bugs.
 - Given the massive amount of money involved in LLMs, it's difficult to find
   information on how productive it actually is, as there is too much hype
-  involved. However, based on the number of companies who initially fired
-  everyone to replace with AI, to then [rehired
+  involved and financial stake involved. However, based on the number of
+  companies who initially fired everyone to replace with AI, to then [rehired
   them](https://www.techspot.com/news/112707-ai-boomerang-effect-more-data-suggests-employers-reversing.html)
   because the AI didn't do what was advertised, it doesn't seem to be as much of
   a productivity boost as claimed.
@@ -171,7 +187,8 @@ productivity gain yet.
   involved and they need to make so much money back from how much was invested.
   It also makes it hard to trust using it when it is being pushed so hard.
 - Early data suggests that AI coding assistants make developers *feel* more
-  productive, but are measurably *less* productive.
+  productive, but are measurably *less* productive (depending on which
+  definition of "productive" is used.
 - Multiple open-source projects, such as
   [Zig](https://codeberg.org/ziglang/zig#strict-no-llm-no-ai-policy) and
   [Godot](https://godotengine.org/article/contribution-policy-2026/) have banned
@@ -183,7 +200,8 @@ productivity gain yet.
 - Use of assistants has increased the burden on (human) code reviewers, as it is
   easier to generate lots of code but there is only so much time (and effort) to
   review all the pull requests. This has lead to more cases of people being
-  burnt out and losing the motivation and enjoyment from the work.
+  burnt out and losing the motivation and enjoyment from the work, as reviewing
+  is substantially more mentally difficult than writing it yourself.
 - The fact that there is no clear evidence on any improvements in hard
   productivity measures for a tool that has so much money invested is in itself
   a concern.
@@ -205,10 +223,10 @@ Prices of using these tools are currently heavily subsidized by investor funds.
 
 - The cost of paying for assistants is currently heavily subsidized by the
   investor funds. And so far, none of the AI companies (aside from
-  hardware/server companies) have made a profit, so the cost of using these
-  assistants will probably increase substantially in the future to pay off this
-  investment. For those with a small budget (like us), to start depending on it
-  could be a big risk.
+  hardware/server companies) [have made a profit](https://isaiprofitable.com),
+  so the cost of using these assistants will probably increase substantially in
+  the future to pay off this investment. For those with a small budget (like
+  us), to start depending on it could be a big risk.
 - Depending on the subscription, the cost can fluctuate heavily by how much
   tokens an AI assistant uses. With agents, these costs can fluctuate quite
   widely, from a few hundred USD a month to thousands, depending on the tasks.
@@ -256,11 +274,15 @@ as the AI companies don't publish these data.
 ## Decision outcome
 
 Given the lack of very strong and clear benefits, and the very strong drawbacks,
-in particular the environmental impacts, we decided to **not** use AI coding
-assistants. This decision is at the organisational level, not for individual
-developers. As an organisation, we will not require, pay for, encourage, enable,
-push for, or suggest using LLMs in our work. However, what tools individual
-developers use and pay for has always been their choice and is up to them.
+in particular the environmental impacts, we decided to **not** use (cloud-based)
+AI coding assistants. This decision is at the organisational level, not for
+individual developers. As an organisation, we will not require, pay for,
+encourage, enable, push for, or suggest using (cloud-based) LLMs in our work.
+
+However, what tools individual developers use and pay for has always been their
+choice and is up to them. Likewise, whether we set up our own local coding
+assistants with our own harnesses using open-weight LLM models is a different
+decision.
 
 ### Consequences
 
