@@ -19,6 +19,29 @@ releases we've made so far, along with what was changed within each release.
 Commits from bots, like `dependabot` or `pre-commit-ci`, are not included in the
 changelog.
 
+## [0.14.0](https://github.com/seedcase-project/decisions/compare/0.13.1..0.14.0) - 2026-11-28
+
+### ✨ Features
+
+- Add decision to *not* use LLMs in work
+  [#330](https://github.com/seedcase-project/decisions/pull/330) by
+  [`@lwjohnst86`](https://github.com/lwjohnst86)
+  ([a7e190f](https://github.com/seedcase-project/decisions/commit/a7e190f28f0dfd57df81623f89cd3e3e484f3890))
+
+### 📝 Documentation
+
+- Switch to Fru's name
+  [#341](https://github.com/seedcase-project/decisions/pull/341) by
+  [`@lwjohnst86`](https://github.com/lwjohnst86)
+  ([faaf7a3](https://github.com/seedcase-project/decisions/commit/faaf7a393f900964002579fc9f66a751efbb1314))
+
+### 💄 Styling
+
+- Update Seedcase Quarto theme
+  [#342](https://github.com/seedcase-project/decisions/pull/342) by
+  [`@lwjohnst86`](https://github.com/lwjohnst86)
+  ([2a76b4d](https://github.com/seedcase-project/decisions/commit/2a76b4d81759a84f61589e290d9104fe894f5f3d))
+
 ## [0.13.1](https://github.com/seedcase-project/decisions/compare/0.13.0..0.13.1) - 2026-09-14
 
 ### 🐛 Fixes
@@ -238,7 +261,7 @@ changelog.
 
 - Add Why Git LFS post
   [#244](https://github.com/seedcase-project/decisions/pull/244) by
-  [`@martonvago`](https://github.com/martonvago)
+  [`@fruvago`](https://github.com/fruvago)
   ([92b0afb](https://github.com/seedcase-project/decisions/commit/92b0afb010a5821f6cc5ab43cb6fcff967f585d0))
 
 ## [0.6.0](https://github.com/seedcase-project/decisions/compare/0.5.0..0.6.0) - 2026-02-04
@@ -306,7 +329,7 @@ changelog.
 
 - Add why mypy post
   [#227](https://github.com/seedcase-project/decisions/pull/227) by
-  [`@martonvago`](https://github.com/martonvago)
+  [`@fruvago`](https://github.com/fruvago)
   ([a6c8060](https://github.com/seedcase-project/decisions/commit/a6c80607b14d540b0d656ecf72cb4bed34972d57))
 
 ### 📝 Documentation
@@ -335,7 +358,7 @@ changelog.
   ([cac950f](https://github.com/seedcase-project/decisions/commit/cac950fcac35b3d5545d861538e1acb0b0e19ae3))
 - Run `just run-all`
   [#228](https://github.com/seedcase-project/decisions/pull/228) by
-  [`@martonvago`](https://github.com/martonvago)
+  [`@fruvago`](https://github.com/fruvago)
   ([f2fcbd5](https://github.com/seedcase-project/decisions/commit/f2fcbd5f1459f3c74d014a39ddb4069b6a0b48df))
 
 ## [0.2.0] - 2025-09-12
@@ -525,10 +548,9 @@ changelog.
   [`@K-Beicher`](https://github.com/K-Beicher)
   ([d1efe54](https://github.com/seedcase-project/decisions/commit/d1efe54684967eccab3135face9d07a363cea147))
 - Include comparison of languages in Why Python post by
-  [`@martonvago`](https://github.com/martonvago)
+  [`@fruvago`](https://github.com/fruvago)
   ([52f1179](https://github.com/seedcase-project/decisions/commit/52f117957891834867874da17d8b83df1d3a0278))
-- Apply suggestions from review by
-  [`@martonvago`](https://github.com/martonvago)
+- Apply suggestions from review by [`@fruvago`](https://github.com/fruvago)
   ([5c3845b](https://github.com/seedcase-project/decisions/commit/5c3845b49791b64f995043d791c717709d2f8234))
 - Complete update to why quarto by [`@K-Beicher`](https://github.com/K-Beicher)
   ([9f86979](https://github.com/seedcase-project/decisions/commit/9f8697913a8532c4cde9ada70e361b793ba3069d))
@@ -567,16 +589,16 @@ changelog.
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([bcf825e](https://github.com/seedcase-project/decisions/commit/bcf825e8f6f61524d0cd2bc13d2347de05375a31))
 - Make references to Seedcase software/products more uniform by
-  [`@martonvago`](https://github.com/martonvago)
+  [`@fruvago`](https://github.com/fruvago)
   ([0affa62](https://github.com/seedcase-project/decisions/commit/0affa626042c0195040910541423270a4f8b1ddd))
 - Large update to why REST
   [#46](https://github.com/seedcase-project/decisions/pull/46) by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([26016ec](https://github.com/seedcase-project/decisions/commit/26016ece3afcd58c9e3ee1418a20f10f7e7a6498))
 - Add more context and comparison of frameworks to Why Django post by
-  [`@martonvago`](https://github.com/martonvago)
+  [`@fruvago`](https://github.com/fruvago)
   ([fb8b28c](https://github.com/seedcase-project/decisions/commit/fb8b28c478a23430522023c2efd4c65dd76c1e30))
-- Format qmd file by [`@martonvago`](https://github.com/martonvago)
+- Format qmd file by [`@fruvago`](https://github.com/fruvago)
   ([888e720](https://github.com/seedcase-project/decisions/commit/888e7205137e1aa3a3a0a31661b19986681ddc3f))
 - Very minor edits by [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([d281ae0](https://github.com/seedcase-project/decisions/commit/d281ae0b8e1800e3f9c03a2428e935e7c77ad406))
@@ -629,11 +651,11 @@ changelog.
   ([b35dc04](https://github.com/seedcase-project/decisions/commit/b35dc04d26e2107791b783bef7409f22275bae4a))
 - Using `jsonschema` tool for checking metadata
   [#134](https://github.com/seedcase-project/decisions/pull/134) by
-  [`@martonvago`](https://github.com/martonvago)
+  [`@fruvago`](https://github.com/fruvago)
   ([576cfc0](https://github.com/seedcase-project/decisions/commit/576cfc032da79a6be8f3bd732baad90e1a36cbac))
 - Why Pandera for data verification/validation
   [#135](https://github.com/seedcase-project/decisions/pull/135) by
-  [`@martonvago`](https://github.com/martonvago)
+  [`@fruvago`](https://github.com/fruvago)
   ([a7b0945](https://github.com/seedcase-project/decisions/commit/a7b09452000e17d675338fa88a4ece06d37ae89c))
 - Add Why Commitizen for changelog generation post
   [#142](https://github.com/seedcase-project/decisions/pull/142) by
@@ -1051,7 +1073,7 @@ changelog.
   [#173](https://github.com/seedcase-project/decisions/pull/173)
 - [`@K-Beicher`](https://github.com/K-Beicher) made their first contribution in
   [#145](https://github.com/seedcase-project/decisions/pull/145)
-- [`@martonvago`](https://github.com/martonvago) made their first contribution
-  in [#135](https://github.com/seedcase-project/decisions/pull/135)
+- [`@fruvago`](https://github.com/fruvago) made their first contribution in
+  [#135](https://github.com/seedcase-project/decisions/pull/135)
 - [`@philter87`](https://github.com/philter87) made their first contribution
 - [`@pchmia`](https://github.com/pchmia) made their first contribution
