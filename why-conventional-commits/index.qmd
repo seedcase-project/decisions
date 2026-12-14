@@ -109,7 +109,7 @@ established conventions for how commit messages should be written. We will
 consider the conventions Conventional Commits and Gitmoji in the following
 sections.
 
-### Conventional commits
+### Conventional Commits
 
 The [Conventional Commits](https://www.conventionalcommits.org/) convention
 builds on the [Angular
@@ -122,7 +122,7 @@ the organised and systematic approach favoured in open-source projects. It is
 also compatible with automated release processes which makes it appealing for
 managing versioning in software projects.
 
-In this way, the Conventional Commits convention adds a both human and
+In this way, the Conventional Commits convention adds a both human- and
 machine-readable structure to commit messages, which can help to make the
 history of the project more understandable and easier to track.
 
