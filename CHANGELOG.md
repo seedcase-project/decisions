@@ -19,6 +19,22 @@ releases we've made so far, along with what was changed within each release.
 Commits from bots, like `dependabot` or `pre-commit-ci`, are not included in the
 changelog.
 
+## [0.14.1](https://github.com/seedcase-project/decisions/compare/0.14.0..0.14.1) - 2026-12-14
+
+### ♻️ Refactor
+
+- Update commit convention post to not use emojis
+  [#366](https://github.com/seedcase-project/decisions/pull/366) by
+  [`@signekb`](https://github.com/signekb)
+  ([988347e](https://github.com/seedcase-project/decisions/commit/988347ee937de47cd8e0248617a7afe7fcc341f7))
+
+### 👷 CI/CD
+
+- Remove emojis from workflow configs
+  [#367](https://github.com/seedcase-project/decisions/pull/367) by
+  [`@signekb`](https://github.com/signekb)
+  ([4cfeb6e](https://github.com/seedcase-project/decisions/commit/4cfeb6e7a2317eafb8695bb2faff1d79ed414cef))
+
 ## [0.14.0](https://github.com/seedcase-project/decisions/compare/0.13.1..0.14.0) - 2026-11-28
 
 ### ✨ Features
@@ -66,10 +82,12 @@ changelog.
   [#280](https://github.com/seedcase-project/decisions/pull/280) by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([32351c2](https://github.com/seedcase-project/decisions/commit/32351c2137bfa2957fbecfee19ed97cfbded8021))
+
 - Post on why to use Rust for making software
   [#279](https://github.com/seedcase-project/decisions/pull/279) by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([7eb432a](https://github.com/seedcase-project/decisions/commit/7eb432ab40919758bd1a91d1155ed862384fdf79))
+
 - Add post on using pytask for workflow management
   [#306](https://github.com/seedcase-project/decisions/pull/306) by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
@@ -88,10 +106,12 @@ changelog.
   [#304](https://github.com/seedcase-project/decisions/pull/304) by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([82a1e2f](https://github.com/seedcase-project/decisions/commit/82a1e2f0a49b1318cbe15a79c8d5f9b226427489))
+
 - Revise post to decide on Pyrefly, not mypy
   [#313](https://github.com/seedcase-project/decisions/pull/313) by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([92008bc](https://github.com/seedcase-project/decisions/commit/92008bc154971ed282e2a6548d477caf146df06f))
+
 - Update `.md`s from template
   [#325](https://github.com/seedcase-project/decisions/pull/325) by
   [`@signekb`](https://github.com/signekb)
@@ -110,18 +130,22 @@ changelog.
   [#284](https://github.com/seedcase-project/decisions/pull/284) by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([ff9a928](https://github.com/seedcase-project/decisions/commit/ff9a92842e43de32b12384c0a3b9eebcf9a07977))
+
 - Only check commit messages from latest tag
   [#290](https://github.com/seedcase-project/decisions/pull/290) by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([9580d18](https://github.com/seedcase-project/decisions/commit/9580d18dbd42068b0a13dd7e73ea82babeedc2c1))
+
 - Switch to single quotes, workflows can't use double
   [#291](https://github.com/seedcase-project/decisions/pull/291) by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([f684dfb](https://github.com/seedcase-project/decisions/commit/f684dfb5e2d90791da13257e3ad607d1117489ee))
+
 - Remove Conventional Commit scope from dependabot
   [#294](https://github.com/seedcase-project/decisions/pull/294) by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([ac5caa9](https://github.com/seedcase-project/decisions/commit/ac5caa9ecdb5daa6b568b4f6fd6c46d4808eff4b))
+
 - Add if contributor guard in new contributors section in `cliff.toml`
   [#327](https://github.com/seedcase-project/decisions/pull/327) by
   [`@signekb`](https://github.com/signekb)
@@ -133,38 +157,47 @@ changelog.
   [#285](https://github.com/seedcase-project/decisions/pull/285) by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([50ae44d](https://github.com/seedcase-project/decisions/commit/50ae44d11bdf2850ad72e1042967a9f2a054e91c))
+
 - Match justfile to template changes
   [#292](https://github.com/seedcase-project/decisions/pull/292) by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([eee892a](https://github.com/seedcase-project/decisions/commit/eee892a99704486ad76d8cf6b86c8821c869a625))
+
 - Remove scopes and use panache in VS Code
   [#293](https://github.com/seedcase-project/decisions/pull/293) by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([82abeb2](https://github.com/seedcase-project/decisions/commit/82abeb2e566708372088cbfe6e2006e03d3175c9))
+
 - Remove leftover files and TODO items
   [#297](https://github.com/seedcase-project/decisions/pull/297) by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([3426301](https://github.com/seedcase-project/decisions/commit/3426301efee1e5743ef95ea13d9eb90b5de54b05))
+
 - Ignore cache folder in `.gitignore`
   [#296](https://github.com/seedcase-project/decisions/pull/296) by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([a3c2919](https://github.com/seedcase-project/decisions/commit/a3c291952c5546dbb379d2af144a5c7946ad2eac))
+
 - Use new team for CODEOWNER
   [#295](https://github.com/seedcase-project/decisions/pull/295) by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([9d1252e](https://github.com/seedcase-project/decisions/commit/9d1252e88b2831f8ce54d6eee9afa65fcbb82336))
+
 - Add navbar a part of Seedcase badge
   [#324](https://github.com/seedcase-project/decisions/pull/324) by
   [`@signekb`](https://github.com/signekb)
   ([fc81d67](https://github.com/seedcase-project/decisions/commit/fc81d67b52dde9aba172c87ce3da7f7e8f3ab55c))
+
 - Update configs and tools from template
   [#322](https://github.com/seedcase-project/decisions/pull/322) by
   [`@signekb`](https://github.com/signekb)
   ([c0dd745](https://github.com/seedcase-project/decisions/commit/c0dd745190ae2fb43efa6fbe46ac54e1a1cfbf5f))
+
 - Exclude URL checks of stackoverflow and stackexchange
   [#323](https://github.com/seedcase-project/decisions/pull/323) by
   [`@signekb`](https://github.com/signekb)
   ([bccfe1e](https://github.com/seedcase-project/decisions/commit/bccfe1e1cc2bc2acb36df13b520f648ca6822770))
+
 - Add missing user and repo name to `cliff.toml`
   [#326](https://github.com/seedcase-project/decisions/pull/326) by
   [`@signekb`](https://github.com/signekb)
@@ -216,6 +249,7 @@ changelog.
   [#257](https://github.com/seedcase-project/decisions/pull/257) by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([245e04a](https://github.com/seedcase-project/decisions/commit/245e04a5e7cdde2587b59573be1126e354230bb7))
+
 - Update Seedcase Quarto theme
   [#274](https://github.com/seedcase-project/decisions/pull/274) by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
@@ -250,6 +284,7 @@ changelog.
   [#247](https://github.com/seedcase-project/decisions/pull/247) by
   [`@signekb`](https://github.com/signekb)
   ([9c62c71](https://github.com/seedcase-project/decisions/commit/9c62c71ea56adf890f6e40a9d1f100fafd1dadd7))
+
 - Add Markdown `rumdl` formatter
   [#252](https://github.com/seedcase-project/decisions/pull/252) by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
@@ -345,6 +380,7 @@ changelog.
   [#209](https://github.com/seedcase-project/decisions/pull/209) by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([2ba4c45](https://github.com/seedcase-project/decisions/commit/2ba4c454ebf14c6eddcf35f683a6b6d3422c89cc))
+
 - Improve workflow security (template updates)
   [#202](https://github.com/seedcase-project/decisions/pull/202) by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
@@ -356,6 +392,7 @@ changelog.
   [#212](https://github.com/seedcase-project/decisions/pull/212) by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([cac950f](https://github.com/seedcase-project/decisions/commit/cac950fcac35b3d5545d861538e1acb0b0e19ae3))
+
 - Run `just run-all`
   [#228](https://github.com/seedcase-project/decisions/pull/228) by
   [`@fruvago`](https://github.com/fruvago)
@@ -368,20 +405,26 @@ changelog.
 - Set up basic Quarto and Git repo standard files by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([31c4669](https://github.com/seedcase-project/decisions/commit/31c466900ee449e250687ba0d4b857fc636aea5f))
+
 - Add category listing to page by [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([031d578](https://github.com/seedcase-project/decisions/commit/031d578b45c3cfc9ecfc53174d143694c48af7c9))
+
 - Add reference section by [`@signekb`](https://github.com/signekb)
   ([907db88](https://github.com/seedcase-project/decisions/commit/907db8893f4d51a29d226f573aba5c0f65d2168e))
+
 - Added a category listing to the page
   [#74](https://github.com/seedcase-project/decisions/pull/74) by
   [`@signekb`](https://github.com/signekb)
   ([a2d9c1d](https://github.com/seedcase-project/decisions/commit/a2d9c1d1f04098a7470b7bc9abe2c5d404586094))
+
 - Add alt labels to navbar logos by [`@signekb`](https://github.com/signekb)
   ([9c98d1c](https://github.com/seedcase-project/decisions/commit/9c98d1caea7f932a6b587778f02f8cf11d3b36ee))
+
 - Decision on why we use or recommend CC0 for data
   [#194](https://github.com/seedcase-project/decisions/pull/194) by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([45a4a22](https://github.com/seedcase-project/decisions/commit/45a4a22452ec663f9e2c2327f63a80c0e61d1596))
+
 - Post on why we use Copier
   [#195](https://github.com/seedcase-project/decisions/pull/195) by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
@@ -392,48 +435,65 @@ changelog.
 - Fixed URLs that we're resolving by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([3be1ed4](https://github.com/seedcase-project/decisions/commit/3be1ed46018b9b1498ff119ae88f4c805b301f14))
+
 - Fix links to internal and external files/content by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([50af2ee](https://github.com/seedcase-project/decisions/commit/50af2eee5fe29996ee976b6eb484eddb562f5b67))
+
 - The yaml header was incomplete. by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([1ef8bdb](https://github.com/seedcase-project/decisions/commit/1ef8bdbd212acaaf68eee325dc194443665d5124))
+
 - Fixed link to internal decision post by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([8da76ba](https://github.com/seedcase-project/decisions/commit/8da76bacbd449cd3bae2615343876514347b9c0f))
+
 - Remove unnecessary style code for column widths by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([e2058f5](https://github.com/seedcase-project/decisions/commit/e2058f554d1019c4e23b10ce018b567a43044e17))
+
 - Apply suggestions from code review by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([91b776b](https://github.com/seedcase-project/decisions/commit/91b776b9667c759b8f2e8a25e6ff7871e8d28fb4))
+
 - Add missing "are" by [`@signekb`](https://github.com/signekb)
   ([25a36f4](https://github.com/seedcase-project/decisions/commit/25a36f4b937a09fb2e920fd24decf3f17979056d))
+
 - Change headers to sentence case by [`@signekb`](https://github.com/signekb)
   ([6c8239c](https://github.com/seedcase-project/decisions/commit/6c8239ce050edfc8316eea2a4c1f394e9b33d453))
+
 - Remove duplicate categories from yaml header by
   [`@signekb`](https://github.com/signekb)
   ([551c1e9](https://github.com/seedcase-project/decisions/commit/551c1e9d72301cb99e86030199dbd678eb92ec98))
+
 - Remove old favicons by [`@signekb`](https://github.com/signekb)
   ([bcc2aa0](https://github.com/seedcase-project/decisions/commit/bcc2aa031b59586231483f722ba9e67d2f84f906))
+
 - Add "Decisions" to logo alt by [`@signekb`](https://github.com/signekb)
   ([94af378](https://github.com/seedcase-project/decisions/commit/94af378536b4a826a34e3a845c2b21b6e261dfb4))
+
 - Elaborate on alt labels by [`@signekb`](https://github.com/signekb)
   ([d287444](https://github.com/seedcase-project/decisions/commit/d2874449f03eaef4afdaeb316e46a59a38463735))
+
 - Shorten alt texts by [`@signekb`](https://github.com/signekb)
   ([869f86d](https://github.com/seedcase-project/decisions/commit/869f86d979a71dd319c800f1e08c81a3fafc108d))
+
 - Remove whitespace by [`@signekb`](https://github.com/signekb)
   ([241cbbd](https://github.com/seedcase-project/decisions/commit/241cbbd97cc5f65a3d1b6432c6a42f9bf8900b03))
+
 - Change contents path so fit new folder structure by
   [`@signekb`](https://github.com/signekb)
   ([1561db9](https://github.com/seedcase-project/decisions/commit/1561db921f94bf955f2f02ea25039492cef8a4fc))
+
 - Update link to values and principles by
   [`@signekb`](https://github.com/signekb)
   ([e2a5c57](https://github.com/seedcase-project/decisions/commit/e2a5c576f9ac6cfbe337580d439e2519933fe0e1))
+
 - There was a double quote accidentally
   [#128](https://github.com/seedcase-project/decisions/pull/128) by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([190afb9](https://github.com/seedcase-project/decisions/commit/190afb919a84f017b9921ba4960ab1b0157a595b))
+
 - Wrong single quote character was used
   [#213](https://github.com/seedcase-project/decisions/pull/213) by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
@@ -444,6 +504,7 @@ changelog.
 - Reduce number of categories, remove redundant/unecessary ones by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([d90c32c](https://github.com/seedcase-project/decisions/commit/d90c32c96c82fb80a5621d7a8cf41dbd8fe1de20))
+
 - Decide on uv, not Poetry
   [#170](https://github.com/seedcase-project/decisions/pull/170) by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
@@ -454,248 +515,330 @@ changelog.
 - *(review)* Apply suggestions from code review by
   [`@signekb`](https://github.com/signekb)
   ([96bc75f](https://github.com/seedcase-project/decisions/commit/96bc75ff624d0f29e5490702862d68b17186ef3a))
+
 - Split the standardisation documentation by
   [`@K-Beicher`](https://github.com/K-Beicher)
   ([e859b2e](https://github.com/seedcase-project/decisions/commit/e859b2ef488af0cb3912a804984f782ce502d148))
+
 - Update with comments from SKB by [`@K-Beicher`](https://github.com/K-Beicher)
   ([bd0dcea](https://github.com/seedcase-project/decisions/commit/bd0dcea9ceaec385b17d3ad3e427e2469dcddb66))
+
 - Edits to "why GitHub Projects" by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([15a2a50](https://github.com/seedcase-project/decisions/commit/15a2a508af5f769ba3ed60232d709e8b7ff2cfd9))
+
 - Edits and formatting fixes to the "why standard shortcuts" file by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([671e64a](https://github.com/seedcase-project/decisions/commit/671e64aabf0c513975a95ef80ba109cffb0f88e3))
+
 - Start of post on decision to use code/text-based tools by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([a9b1d89](https://github.com/seedcase-project/decisions/commit/a9b1d89ebcf8327d72ee77ff43b453741f9e00c0))
+
 - License decision should realistically be in community, not design by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([256ca28](https://github.com/seedcase-project/decisions/commit/256ca28d7f05b9334b768341fcc90719bf426e45))
+
 - Small edits to why MIT by [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([027b80e](https://github.com/seedcase-project/decisions/commit/027b80ed6ad723636e117a1492fa9aadc0649832))
+
 - Moved to community decisions by [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([dac43f8](https://github.com/seedcase-project/decisions/commit/dac43f8e0fe3a1b888958b807dfaf98174dd88af))
+
 - Add template decision post to community folder by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([69d69b2](https://github.com/seedcase-project/decisions/commit/69d69b229323a8515486724ae410430e50058840))
+
 - Edits to the decision post for linters/formatters by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([4000eab](https://github.com/seedcase-project/decisions/commit/4000eabdab221722e11f7f915816d28a3195ca89))
+
 - Reviewed and edited post by [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([ca6b60a](https://github.com/seedcase-project/decisions/commit/ca6b60a09d888d7a65805eff5e253503a084e5a0))
+
 - Mostly just reformats, small edits, and making it more consistent with other
   posts by [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([c2fbdbb](https://github.com/seedcase-project/decisions/commit/c2fbdbb588293471e3527471b952603230ac5521))
+
 - Add instructions on how to create a decision post by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([b05b61d](https://github.com/seedcase-project/decisions/commit/b05b61d7247560fc647d6e1795ba472fde605c90))
+
 - Add some notes for this draft post by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([62b8540](https://github.com/seedcase-project/decisions/commit/62b8540b0fc41623ee7fdc5de8ad6ea0bf620a2c))
+
 - Start file to write about decision to use GitHub by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([66c4a17](https://github.com/seedcase-project/decisions/commit/66c4a1776b4cd896158fb2ac9d175b170a253080))
+
 - Add description and link to guiding principles by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([fcbea42](https://github.com/seedcase-project/decisions/commit/fcbea4204f234aa82f534a8385a31cdd884c1d55))
+
 - Switch to draft, we might not use REST APIs by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([b8062f0](https://github.com/seedcase-project/decisions/commit/b8062f0670db5e17d9a89a38eefef294e24ec301))
+
 - Decision post on why to use poetry by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([361af06](https://github.com/seedcase-project/decisions/commit/361af0694b0ddbc5a0647334b45950f4e5498dcb))
+
 - Edits based on the comments and feedback in the PR review by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([f21bad9](https://github.com/seedcase-project/decisions/commit/f21bad977aa7573400083c565654ff823c771509))
+
 - Moved this post from the design docs. by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([d74baf2](https://github.com/seedcase-project/decisions/commit/d74baf2cfc2a5611ffff1c4d7b3d20421c152f25))
+
 - Small edits by [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([5cc5f6c](https://github.com/seedcase-project/decisions/commit/5cc5f6cd22c74ca2488163a17dfd3bae3f4a898e))
+
 - Complete update to why REST by [`@K-Beicher`](https://github.com/K-Beicher)
   ([ed35d56](https://github.com/seedcase-project/decisions/commit/ed35d567bba6539970cd61f8facddfa905701633))
+
 - Format sub-set of files to comply with template-1 by
   [`@K-Beicher`](https://github.com/K-Beicher)
   ([c39ba00](https://github.com/seedcase-project/decisions/commit/c39ba00a85eba2d1fe682baca6ace2e38d85f0cd))
+
 - Apply suggestions from review by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([0b9d209](https://github.com/seedcase-project/decisions/commit/0b9d2096c8a508c7e23d6181170fd8d45c4721ef))
+
 - Format sub-set of files to comply with template-3 by
   [`@K-Beicher`](https://github.com/K-Beicher)
   ([b059afd](https://github.com/seedcase-project/decisions/commit/b059afd806cdf9ccc57e47f03680944d345781f9))
+
 - Update why text based with template by
   [`@K-Beicher`](https://github.com/K-Beicher)
   ([fce7d7c](https://github.com/seedcase-project/decisions/commit/fce7d7cfdbfc2764bea273d1c3556ce48ebe0a7d))
+
 - Format sub-set of files to comply with template-2 by
   [`@K-Beicher`](https://github.com/K-Beicher)
   ([8ff0507](https://github.com/seedcase-project/decisions/commit/8ff0507489d62939ab46531282534193534dd332))
+
 - Update github projects with coding for benefits-drawbacks by
   [`@K-Beicher`](https://github.com/K-Beicher)
   ([846352e](https://github.com/seedcase-project/decisions/commit/846352e04f3862cf1ddc23407ecddd5eebc1f8fa))
+
 - Complete update to why discord by [`@K-Beicher`](https://github.com/K-Beicher)
   ([a9412c0](https://github.com/seedcase-project/decisions/commit/a9412c0996b1a60bd1dbd4892481387d8b9f0cac))
+
 - Apply suggestions from review by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([b20083c](https://github.com/seedcase-project/decisions/commit/b20083c284a10a311c56709ad0266db4d7d42ca7))
+
 - Complete update to why django by [`@K-Beicher`](https://github.com/K-Beicher)
   ([d04406f](https://github.com/seedcase-project/decisions/commit/d04406ff02506e70641c60def07e3c360bf1abaa))
+
 - Update with options code by [`@K-Beicher`](https://github.com/K-Beicher)
   ([0a9de39](https://github.com/seedcase-project/decisions/commit/0a9de39487db5e94207bdfbbd9d9979bf2cb95b1))
+
 - Removed the ruby on rails, since it uses Ruby not Python by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([08554dc](https://github.com/seedcase-project/decisions/commit/08554dc4b6d3db70c388457f833797a980cc1e5b))
+
 - Format sub-set of files to comply with template-3 by
   [`@K-Beicher`](https://github.com/K-Beicher)
   ([d1efe54](https://github.com/seedcase-project/decisions/commit/d1efe54684967eccab3135face9d07a363cea147))
+
 - Include comparison of languages in Why Python post by
   [`@fruvago`](https://github.com/fruvago)
   ([52f1179](https://github.com/seedcase-project/decisions/commit/52f117957891834867874da17d8b83df1d3a0278))
+
 - Apply suggestions from review by [`@fruvago`](https://github.com/fruvago)
   ([5c3845b](https://github.com/seedcase-project/decisions/commit/5c3845b49791b64f995043d791c717709d2f8234))
+
 - Complete update to why quarto by [`@K-Beicher`](https://github.com/K-Beicher)
   ([9f86979](https://github.com/seedcase-project/decisions/commit/9f8697913a8532c4cde9ada70e361b793ba3069d))
+
 - Add options for other website generators by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([b5aa2ec](https://github.com/seedcase-project/decisions/commit/b5aa2eca1972f8bfea77abd8aaa6551f962a2f47))
+
 - Apply suggestions from review by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([36c18d7](https://github.com/seedcase-project/decisions/commit/36c18d70a3f739c2bb54e45313635720e6cdd097))
+
 - Updates to quarto decision post based on comments from @signekb by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([cc759ef](https://github.com/seedcase-project/decisions/commit/cc759efaf8c14703a5f070380e615a96704392c6))
+
 - Apply suggestions from review by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([49fcd64](https://github.com/seedcase-project/decisions/commit/49fcd645370df998175304ef03bfa20192da4bd4))
+
 - Init why conventional commits decision post by
   [`@signekb`](https://github.com/signekb)
   ([b18e180](https://github.com/seedcase-project/decisions/commit/b18e180a2e474833fc3ef744ea49ca54bfb9efd8))
+
 - Remove the Angular convention (too similar to Conventional) and rework post
   based on feedback by [`@signekb`](https://github.com/signekb)
   ([b4b20b0](https://github.com/seedcase-project/decisions/commit/b4b20b0ba73848cd99df6d863151ff2340e94d52))
+
 - Fix typo - "Gitmojis" -> "Gitmoji" by [`@signekb`](https://github.com/signekb)
   ([8f5ec23](https://github.com/seedcase-project/decisions/commit/8f5ec23497ccd545784752e54f08cb9ee6f91ffc))
+
 - Add categories to yaml header by [`@signekb`](https://github.com/signekb)
   ([daa5eb7](https://github.com/seedcase-project/decisions/commit/daa5eb7db61e86effe5e2bdf4dd7c39986dc8733))
+
 - Add decision post on using SemVer by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([b8106dc](https://github.com/seedcase-project/decisions/commit/b8106dc4445785cfe1336eb2f08f661323a78969))
+
 - Small typo, should be every 6 months, not 4 by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([b99f92b](https://github.com/seedcase-project/decisions/commit/b99f92b7b6d3aa1b620f281e731e5c3f1c91a0cc))
+
 - Apply suggestions from review by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([fe61b23](https://github.com/seedcase-project/decisions/commit/fe61b239e5f86004a374d08b97ea43b9cb5396f2))
+
 - Add examples of tools that work with SemVer by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([bcf825e](https://github.com/seedcase-project/decisions/commit/bcf825e8f6f61524d0cd2bc13d2347de05375a31))
+
 - Make references to Seedcase software/products more uniform by
   [`@fruvago`](https://github.com/fruvago)
   ([0affa62](https://github.com/seedcase-project/decisions/commit/0affa626042c0195040910541423270a4f8b1ddd))
+
 - Large update to why REST
   [#46](https://github.com/seedcase-project/decisions/pull/46) by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([26016ec](https://github.com/seedcase-project/decisions/commit/26016ece3afcd58c9e3ee1418a20f10f7e7a6498))
+
 - Add more context and comparison of frameworks to Why Django post by
   [`@fruvago`](https://github.com/fruvago)
   ([fb8b28c](https://github.com/seedcase-project/decisions/commit/fb8b28c478a23430522023c2efd4c65dd76c1e30))
+
 - Format qmd file by [`@fruvago`](https://github.com/fruvago)
   ([888e720](https://github.com/seedcase-project/decisions/commit/888e7205137e1aa3a3a0a31661b19986681ddc3f))
+
 - Very minor edits by [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([d281ae0](https://github.com/seedcase-project/decisions/commit/d281ae0b8e1800e3f9c03a2428e935e7c77ad406))
+
 - Add why conventioanl branches post by [`@signekb`](https://github.com/signekb)
   ([a301fbd](https://github.com/seedcase-project/decisions/commit/a301fbd5907fcf40b1b44a98a055729d1f0f1333))
+
 - Add references by [`@signekb`](https://github.com/signekb)
   ([8acde7e](https://github.com/seedcase-project/decisions/commit/8acde7ee09435d76b5d04b372196f01c46120d38))
+
 - Add date to the yaml by [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([42e08e3](https://github.com/seedcase-project/decisions/commit/42e08e320dfc52a37b31a6d3520c01248dc097b9))
+
 - Apply suggestions from review by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([6c5421d](https://github.com/seedcase-project/decisions/commit/6c5421d5bf0d50a334e3f6104dcbbfbcb02d381a))
+
 - Write a why accessibility document by
   [`@K-Beicher`](https://github.com/K-Beicher)
   ([eac1e93](https://github.com/seedcase-project/decisions/commit/eac1e9365628b8ed66b27788ae5e9530767a958d))
+
 - Update to a few more complex suggestions by
   [`@K-Beicher`](https://github.com/K-Beicher)
   ([9a2ce1d](https://github.com/seedcase-project/decisions/commit/9a2ce1d68390fd2f6af2967f4b96da646c61e9d2))
+
 - Reformat to use benefits and drawbacks structure by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([948680d](https://github.com/seedcase-project/decisions/commit/948680d785145be3916410503a1bef9a8fac6a8f))
+
 - Decision post on why to use the Frictionless Data standard
   [#100](https://github.com/seedcase-project/decisions/pull/100) by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([c3ae7ca](https://github.com/seedcase-project/decisions/commit/c3ae7ca7344cbbbfb3ba3cf700abe67cac599a40))
+
 - Decision post on why to use pytest
   [#102](https://github.com/seedcase-project/decisions/pull/102) by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([b66138c](https://github.com/seedcase-project/decisions/commit/b66138c760cabe88ec0c7a974d7841f5e41477a1))
+
 - Update README with correct instructions by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([79bc4b8](https://github.com/seedcase-project/decisions/commit/79bc4b8e014baf4b361647f6ffcc44d0f86f6238))
+
 - Small clarification on text by [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([cddb529](https://github.com/seedcase-project/decisions/commit/cddb529b59214c64074ed1d0fe4f81ed1edcc4d2))
+
 - Add why post for using quartodocs
   [#121](https://github.com/seedcase-project/decisions/pull/121) by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([7daeae1](https://github.com/seedcase-project/decisions/commit/7daeae18887406e6ca2bea2c1521b6d154c1bdae))
+
 - Decision post on using commitizen for commit linting
   [#127](https://github.com/seedcase-project/decisions/pull/127) by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([d9cfc25](https://github.com/seedcase-project/decisions/commit/d9cfc25195f0f2621b01673700a9e91e90919de2))
+
 - Why FigJam decision post
   [#120](https://github.com/seedcase-project/decisions/pull/120) by
   [`@K-Beicher`](https://github.com/K-Beicher)
   ([f525f7b](https://github.com/seedcase-project/decisions/commit/f525f7b24d59a54b792743b98908dbed48d27ae0))
+
 - Decision post for versioning with Commitizen
   [#136](https://github.com/seedcase-project/decisions/pull/136) by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([b35dc04](https://github.com/seedcase-project/decisions/commit/b35dc04d26e2107791b783bef7409f22275bae4a))
+
 - Using `jsonschema` tool for checking metadata
   [#134](https://github.com/seedcase-project/decisions/pull/134) by
   [`@fruvago`](https://github.com/fruvago)
   ([576cfc0](https://github.com/seedcase-project/decisions/commit/576cfc032da79a6be8f3bd732baad90e1a36cbac))
+
 - Why Pandera for data verification/validation
   [#135](https://github.com/seedcase-project/decisions/pull/135) by
   [`@fruvago`](https://github.com/fruvago)
   ([a7b0945](https://github.com/seedcase-project/decisions/commit/a7b09452000e17d675338fa88a4ece06d37ae89c))
+
 - Add Why Commitizen for changelog generation post
   [#142](https://github.com/seedcase-project/decisions/pull/142) by
   [`@signekb`](https://github.com/signekb)
   ([48eed59](https://github.com/seedcase-project/decisions/commit/48eed5900ed664b58dbef60df35e1f60d3200ae1))
+
 - Decision post on a data processing tool
   [#145](https://github.com/seedcase-project/decisions/pull/145) by
   [`@K-Beicher`](https://github.com/K-Beicher)
   ([6f087fd](https://github.com/seedcase-project/decisions/commit/6f087fd2a826a2dc541874cdc35941469b122dde))
+
 - Add pages for current and previous decisions
   [#159](https://github.com/seedcase-project/decisions/pull/159) by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([fce1dd1](https://github.com/seedcase-project/decisions/commit/fce1dd16b2bc25db230c6f685849d1c459832422))
+
 - Update MIT license post
   [#164](https://github.com/seedcase-project/decisions/pull/164) by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([19793eb](https://github.com/seedcase-project/decisions/commit/19793eb40ad5e24621a6efe8fe03cb4d43b3f3fb))
+
 - Add why Markdown post
   [#167](https://github.com/seedcase-project/decisions/pull/167) by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([e2f0dcf](https://github.com/seedcase-project/decisions/commit/e2f0dcff350af67b5e7fb63935a9387f0dfde40c))
+
 - Decision post on using Parquet
   [#168](https://github.com/seedcase-project/decisions/pull/168) by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([7edf281](https://github.com/seedcase-project/decisions/commit/7edf2817d5bd0d4a115dc1e1a4ca2c8ee8355fe0))
+
 - Fix typos [#173](https://github.com/seedcase-project/decisions/pull/173) by
   [`@signekb`](https://github.com/signekb)
   ([cbfbbe4](https://github.com/seedcase-project/decisions/commit/cbfbbe44121abede6d3d9ff18f9f7da831d9621d))
+
 - Convert LICENSE to Markdown version
   [#203](https://github.com/seedcase-project/decisions/pull/203) by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([c468036](https://github.com/seedcase-project/decisions/commit/c468036ac215c116e4e1a39a05f501c7e38ae99d))
+
 - Add Code of Conduct from template
   [#206](https://github.com/seedcase-project/decisions/pull/206) by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([f337156](https://github.com/seedcase-project/decisions/commit/f337156e0dacbee125e5976387280c8380026c87))
+
 - Add CONTRIBUTING page
   [#208](https://github.com/seedcase-project/decisions/pull/208) by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([7e4cea6](https://github.com/seedcase-project/decisions/commit/7e4cea6a0f9add1ddcae940905ea03513c30d902))
+
 - Update README based on template
   [#211](https://github.com/seedcase-project/decisions/pull/211) by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
@@ -706,32 +849,43 @@ changelog.
 - Use a consistent format for the titles of the posts by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([7b59087](https://github.com/seedcase-project/decisions/commit/7b590877e20393d77a179eed218249cc031a967e))
+
 - Renamed to match other files by [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([4c7eb76](https://github.com/seedcase-project/decisions/commit/4c7eb769dce85c77fb3f5be1ce3b523c96077851))
+
 - Style changes to how posts are displayed, using a grid, box style by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([52e0bf9](https://github.com/seedcase-project/decisions/commit/52e0bf9ce293fe0b7950f4f64b5ac6dbfdb11193))
+
 - Remove sidebar because it wasn't needed and didn't look good by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([e6b5969](https://github.com/seedcase-project/decisions/commit/e6b59698d6f24fcabbefa9d8883713ed388b0081))
+
 - Use columns instead of linear lists for comparing benefits and drawback (in
   template) by [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([c28cdd6](https://github.com/seedcase-project/decisions/commit/c28cdd6383e0beb776b664a129089b042285a5e7))
+
 - Format post by [`@signekb`](https://github.com/signekb)
   ([89639fc](https://github.com/seedcase-project/decisions/commit/89639fc1a54af79949002fd0556a31ccc23de1b4))
+
 - Sentence case headers in all decision posts by
   [`@signekb`](https://github.com/signekb)
   ([ecc9646](https://github.com/seedcase-project/decisions/commit/ecc96463469272d6785cd2e400c262e597ce1ec4))
+
 - Format post by [`@signekb`](https://github.com/signekb)
   ([eac6df8](https://github.com/seedcase-project/decisions/commit/eac6df8839cf99b7c239cbd9622561f2874e178f))
+
 - Only reformat this file by [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([2695ca9](https://github.com/seedcase-project/decisions/commit/2695ca9ec563b0913191d092c7a3054bc6246b62))
+
 - Add logo to navbar by [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([1dee7ea](https://github.com/seedcase-project/decisions/commit/1dee7ea1efd7dd32f9875f9859ab733068a6d77c))
+
 - Make a landing page section, with illustration
   [#126](https://github.com/seedcase-project/decisions/pull/126) by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([0ba6102](https://github.com/seedcase-project/decisions/commit/0ba6102cb9b5032f73a26cc638b6abe46d9e22af))
+
 - Update Quarto extension theme
   [#214](https://github.com/seedcase-project/decisions/pull/214) by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
@@ -742,6 +896,7 @@ changelog.
 - Set connection to Netlify to host the website by
   [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([6081c25](https://github.com/seedcase-project/decisions/commit/6081c253d6b54e10e5ea349aa7b1fdac1fcd84eb))
+
 - No longer need these by [`@lwjohnst86`](https://github.com/lwjohnst86)
   ([e5037d2](https://github.com/seedcase-project/decisions/commit/e5037d2690d821d35edfd8cc9a63c8bf01010bb7))
 
@@ -1065,15 +1220,23 @@ changelog.
 ### ❤️ New contributors
 
 - `@github-actions[bot]` started making automated contributions
+
 - [`@lwjohnst86`](https://github.com/lwjohnst86) made their first contribution
   in [#213](https://github.com/seedcase-project/decisions/pull/213)
+
 - `@pre-commit-ci[bot]` started making automated contributions
+
 - `@sync-files-token[bot]` started making automated contributions
+
 - [`@signekb`](https://github.com/signekb) made their first contribution in
   [#173](https://github.com/seedcase-project/decisions/pull/173)
+
 - [`@K-Beicher`](https://github.com/K-Beicher) made their first contribution in
   [#145](https://github.com/seedcase-project/decisions/pull/145)
+
 - [`@fruvago`](https://github.com/fruvago) made their first contribution in
   [#135](https://github.com/seedcase-project/decisions/pull/135)
+
 - [`@philter87`](https://github.com/philter87) made their first contribution
+
 - [`@pchmia`](https://github.com/pchmia) made their first contribution
