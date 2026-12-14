@@ -30,11 +30,13 @@ the review process. It can also support coherence and consistency across
 contributions, which is especially important when working in a team-based and
 open source setting.
 
-::: callout-caution
-Note that the benefits described above are tightly coupled to a clear,
-consistent workflow on commit frequency and content (see the decision post on
-why we aim to make [atomic commits and
-PRs](/why-atomic-commits-and-prs/index.qmd)).
+::: callout-note
+The benefits described here are tightly coupled to a clear, consistent workflow
+on commit frequency and content (see the decision post on why we aim to make
+[atomic commits and PRs](/why-atomic-commits-and-prs/index.qmd)). Following a
+convention also enables automations, such as [changelog
+generation](/why-changelog-with-git-cliff/index.qmd) and
+[releases](/why-semantic-release-with-cocogitto/index.qmd).
 :::
 
 Since commit message conventions are not enforced by Git itself, but rather by
@@ -64,9 +66,9 @@ In addition, some commit message conventions can automate changelogs and release
 processes, which is beneficial for version management and for communicating
 changes to users and contributors.
 
-::: callout-caution
-Note that most commit conventions and best practices follow the same general
-principles, with some differences in syntax and structure.
+::: callout-note
+Most commit conventions and best practices follow the same general principles,
+with some differences in syntax and structure.
 
 In general, a commit message should be **clear and concise** (brief, but
 specific descriptions, avoiding vagueness and ambiguity), **relevant** (focus
