@@ -210,6 +210,9 @@ scan, especially for those who are more visually oriented.
   be harder to understand the meaning of the commit.
 - No structured format for the body or footer of the commit message to provide
   more context.
+- Deciding on which emoji to use, because there is so many to choose from, adds
+  to the developer's cognitive load---more than following a convention with less
+  "types" such as the Conventional Commits convention.
 :::::
 :::
 
