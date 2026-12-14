@@ -70,19 +70,18 @@ the team and across external contributions.
 
 Since we follow the [GitHub flow](/why-github-flow/index.qmd), changes are made
 on topic branches and reviewed before merging into the main branch. Having a
-clear commit message convention can ease the review process, as the context and
-purpose of changes will be clearer for reviewers.
-
-In addition, some commit message conventions can automate changelogs and release
-processes, which is beneficial for version management and for communicating
-changes to users and contributors.
+clear commit message convention eases the review process, as the context and
+purpose of changes will be clearer for reviewers. In addition, some commit
+message conventions can automate changelogs and release processes, which is
+beneficial for version management and for communicating changes to users and
+contributors.
 
 ::: callout-note
 Most commit conventions and best practices follow the same general principles,
 with some differences in syntax and structure.
 
 In general, a commit message should be **clear and concise** (brief, but
-specific descriptions, avoiding vagueness and ambiguity), **relevant** (focus
+specific descriptions, avoiding vagueness and ambiguity), **relevant** (focus on
 the *why*, not the *how* of the implementation), and **consistent** (follow a
 standard format).
 
@@ -119,7 +118,7 @@ but was generalised to go beyond Typescript. It's widely adopted due to its
 compatibility with semantic versioning and automated release processes.
 Moreover, it's commonly used in various software development communities,
 including the open source communities. Its structured format aligns well with
-the organized and systematic approach favoured in open-source projects. It is
+the organised and systematic approach favoured in open-source projects. It is
 also compatible with automated release processes which makes it appealing for
 managing versioning in software projects.
 
@@ -146,7 +145,7 @@ codebase that the commit is affecting. The **description** is a mandatory field
 that provides a concise summary of the change.
 
 The optional **body** provides a longer description of the change, including the
-motivation of why the changes was implemented and how it contrasts with previous
+motivation of why the change was implemented and how it contrasts with previous
 implementations. The optional **footer** contains metadata about the change,
 such as potential breaking changes and references to relevant issues.
 
