@@ -1,9 +1,9 @@
 ---
-title: "Why conventional commits (with optional emojis)"
+title: "Why Conventional Commits"
 description: >-
-  Our reasons for using conventional commits (with optional emojis following the
-  Gitmoji convention) across Seedcase repositories.
+  Our reasons for using Conventional Commits across Seedcase repositories.
 date: "2024-05-14"
+date-modified: "2026-12-14"
 categories:
   - git
   - communicate
@@ -14,6 +14,17 @@ categories:
 ::: content-hidden
 Use other decision posts as inspiration to writing these. Leave the
 content-hidden sections in the text for future reference.
+:::
+
+::: callout-note
+We originally (2024-05-14) decided to follow the Conventional Commits convention
+*with* optional emojis following the Gitmoji convention. However, after using
+the emojis for a couple of years we've found that they don't add much practical
+value (although they make the commits more colourful) and they aren't worth the
+extra time and cognitive load it takes to decide which one to use.
+
+We won't go back and change the old commit messages, so our repositories will
+have a mix of commits with and without emojis.
 :::
 
 ## Context and problem statement
@@ -215,14 +226,22 @@ everyone agrees on and follows. Both conventions described above include a
 structured format for commit messages, which can help to make the history of the
 project more understandable and easier to track.
 
-We decided to use the **Conventional Commits** convention with the inclusion of
-optional emojis (following the use of emojis in the **Gitmoji** convention). The
-Conventional Commits convention is widely adopted, has an easy-to-use [VS Code
+We decided to use the **Conventional Commits** convention, since this convention
+is widely adopted, has an easy-to-use [VS Code
 extension](https://marketplace.visualstudio.com/items?itemName=vivaxy.vscode-conventional-commits),
-and can be used to generate SemVar changelogs. Since emojis are incorporated in
+and can be used to generate SemVer changelogs. Since emojis are incorporated in
 the Conventional Commits extension, we have the option to include emojis in
-commit messages to make commit messages more visually appealing and easier to
-scan for purpose or intention.
+commit messages which could make commit messages more visually appealing and
+easier to scan for purpose or intention. In some types of repositories, e.g.,
+documentation or data package projects, emojis can add context to the commit
+type. For example, `refactor` could cover anything from grammar changes to
+reordering sections, and different emojis could distinguish between them.
+
+However, we've decided to not use emojis since the commit description can convey
+the same information, and choosing the appropriate emoji adds to the cognitive
+load of writing a commit. Emojis also don't add practical value in relation to
+automations, as e.g., changelog generation and releases rely on the textual
+commit type.
 
 ### Consequences
 
@@ -230,15 +249,15 @@ scan for purpose or intention.
 List some potential consequences of this decision.
 :::
 
-By using the Conventional Commits convention with optional emojis, we aim to
-make our commit messages more consistent, informative, and visually appealing.
-This will help to improve the readability of the commit history, facilitate the
-review process, and automate changelogs and release processes. This fits well
-with the open source philosophies we strive to follow. However, to achieve these
-benefits, it is important that everyone in the team as well as potential
-external contributors are aware of and follow this convention. Within the
-Seedcase core team, we all use VS Code and the easy-to-use extension enables us
-to follow the Conventional Commits convention effortlessly.
+By using the Conventional Commits convention we aim to make our commit messages
+more consistent and informative. This will help to improve the readability of
+the commit history, facilitate the review process, and automate changelogs and
+release processes. This fits well with the open source philosophies we strive to
+follow. However, to achieve these benefits, it is important that everyone in the
+team as well as potential external contributors are aware of and follow this
+convention. Within the Seedcase core team, we all use VS Code and the
+easy-to-use extension enables us to follow the Conventional Commits convention
+effortlessly.
 
 Note that following a commit message convention alone doesn't ensure a clear
 project history. Following a commit convention that includes commit content and
