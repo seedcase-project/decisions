@@ -42,8 +42,8 @@ generation](/why-changelog-with-git-cliff/index.qmd) and
 Since commit message conventions are not enforced by Git itself, but rather by
 the team working on a given project, the question becomes:
 
-Which commit message convention should we follow when we write commit messages
-in Seedcase codebases?
+*Which commit message convention should we follow when we write commit messages
+in Seedcase codebases?*
 
 ## Decision drivers
 
