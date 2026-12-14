@@ -1,9 +1,9 @@
 ---
-title: "Why conventional commits (with optional emojis)"
+title: "Why Conventional Commits"
 description: >-
-  Our reasons for using conventional commits (with optional emojis following the
-  Gitmoji convention) across Seedcase repositories.
+  Our reasons for using Conventional Commits across Seedcase repositories.
 date: "2024-05-14"
+date-modified: "2026-12-14"
 categories:
   - git
   - communicate
@@ -14,6 +14,17 @@ categories:
 ::: content-hidden
 Use other decision posts as inspiration to writing these. Leave the
 content-hidden sections in the text for future reference.
+:::
+
+::: callout-note
+We originally (2024-05-14) decided to follow the Conventional Commits convention
+*with* optional emojis following the Gitmoji convention. However, after using
+the emojis for a couple of years we've found that they don't add much practical
+value (although they make the commits more colourful) and they aren't worth the
+extra time and cognitive load it takes to decide which one to use.
+
+We won't go back and change the old commit messages, so our repositories will
+have a mix of commits with and without emojis.
 :::
 
 ## Context and problem statement
@@ -30,18 +41,20 @@ the review process. It can also support coherence and consistency across
 contributions, which is especially important when working in a team-based and
 open source setting.
 
-::: callout-caution
-Note that the benefits described above are tightly coupled to a clear,
-consistent workflow on commit frequency and content (see the decision post on
-why we aim to make [atomic commits and
-PRs](/why-atomic-commits-and-prs/index.qmd)).
+::: callout-note
+The benefits described here are tightly coupled to a clear, consistent workflow
+on commit frequency and content (see the decision post on why we aim to make
+[atomic commits and PRs](/why-atomic-commits-and-prs/index.qmd)). Following a
+convention also enables automations, such as [changelog
+generation](/why-changelog-with-git-cliff/index.qmd) and
+[releases](/why-semantic-release-with-cocogitto/index.qmd).
 :::
 
 Since commit message conventions are not enforced by Git itself, but rather by
 the team working on a given project, the question becomes:
 
-Which commit message convention should we follow when we write commit messages
-in Seedcase codebases?
+*Which commit message convention should we follow when we write commit messages
+in Seedcase codebases?*
 
 ## Decision drivers
 
@@ -57,19 +70,18 @@ the team and across external contributions.
 
 Since we follow the [GitHub flow](/why-github-flow/index.qmd), changes are made
 on topic branches and reviewed before merging into the main branch. Having a
-clear commit message convention can ease the review process, as the context and
-purpose of changes will be clearer for reviewers.
+clear commit message convention eases the review process, as the context and
+purpose of changes will be clearer for reviewers. In addition, some commit
+message conventions can automate changelogs and release processes, which is
+beneficial for version management and for communicating changes to users and
+contributors.
 
-In addition, some commit message conventions can automate changelogs and release
-processes, which is beneficial for version management and for communicating
-changes to users and contributors.
-
-::: callout-caution
-Note that most commit conventions and best practices follow the same general
-principles, with some differences in syntax and structure.
+::: callout-note
+Most commit conventions and best practices follow the same general principles,
+with some differences in syntax and structure.
 
 In general, a commit message should be **clear and concise** (brief, but
-specific descriptions, avoiding vagueness and ambiguity), **relevant** (focus
+specific descriptions, avoiding vagueness and ambiguity), **relevant** (focus on
 the *why*, not the *how* of the implementation), and **consistent** (follow a
 standard format).
 
@@ -97,7 +109,7 @@ established conventions for how commit messages should be written. We will
 consider the conventions Conventional Commits and Gitmoji in the following
 sections.
 
-### Conventional commits
+### Conventional Commits
 
 The [Conventional Commits](https://www.conventionalcommits.org/) convention
 builds on the [Angular
@@ -106,11 +118,11 @@ but was generalised to go beyond Typescript. It's widely adopted due to its
 compatibility with semantic versioning and automated release processes.
 Moreover, it's commonly used in various software development communities,
 including the open source communities. Its structured format aligns well with
-the organized and systematic approach favoured in open-source projects. It is
+the organised and systematic approach favoured in open-source projects. It is
 also compatible with automated release processes which makes it appealing for
 managing versioning in software projects.
 
-In this way, the Conventional Commits convention adds a both human and
+In this way, the Conventional Commits convention adds a both human- and
 machine-readable structure to commit messages, which can help to make the
 history of the project more understandable and easier to track.
 
@@ -133,7 +145,7 @@ codebase that the commit is affecting. The **description** is a mandatory field
 that provides a concise summary of the change.
 
 The optional **body** provides a longer description of the change, including the
-motivation of why the changes was implemented and how it contrasts with previous
+motivation of why the change was implemented and how it contrasts with previous
 implementations. The optional **footer** contains metadata about the change,
 such as potential breaking changes and references to relevant issues.
 
@@ -198,6 +210,9 @@ scan, especially for those who are more visually oriented.
   be harder to understand the meaning of the commit.
 - No structured format for the body or footer of the commit message to provide
   more context.
+- Deciding on which emoji to use, because there is so many to choose from, adds
+  to the developer's cognitive load---more than following a convention with less
+  "types" such as the Conventional Commits convention.
 :::::
 :::
 
@@ -213,14 +228,22 @@ everyone agrees on and follows. Both conventions described above include a
 structured format for commit messages, which can help to make the history of the
 project more understandable and easier to track.
 
-We decided to use the **Conventional Commits** convention with the inclusion of
-optional emojis (following the use of emojis in the **Gitmoji** convention). The
-Conventional Commits convention is widely adopted, has an easy-to-use [VS Code
+We decided to use the **Conventional Commits** convention, since this convention
+is widely adopted, has an easy-to-use [VS Code
 extension](https://marketplace.visualstudio.com/items?itemName=vivaxy.vscode-conventional-commits),
-and can be used to generate SemVar changelogs. Since emojis are incorporated in
+and can be used to generate SemVer changelogs. Since emojis are incorporated in
 the Conventional Commits extension, we have the option to include emojis in
-commit messages to make commit messages more visually appealing and easier to
-scan for purpose or intention.
+commit messages which could make commit messages more visually appealing and
+easier to scan for purpose or intention. In some types of repositories, e.g.,
+documentation or data package projects, emojis can add context to the commit
+type. For example, `refactor` could cover anything from grammar changes to
+reordering sections, and different emojis could distinguish between them.
+
+However, we've decided to not use emojis since the commit description can convey
+the same information, and choosing the appropriate emoji adds to the cognitive
+load of writing a commit. Emojis also don't add practical value in relation to
+automations, as e.g., changelog generation and releases rely on the textual
+commit type.
 
 ### Consequences
 
@@ -228,15 +251,15 @@ scan for purpose or intention.
 List some potential consequences of this decision.
 :::
 
-By using the Conventional Commits convention with optional emojis, we aim to
-make our commit messages more consistent, informative, and visually appealing.
-This will help to improve the readability of the commit history, facilitate the
-review process, and automate changelogs and release processes. This fits well
-with the open source philosophies we strive to follow. However, to achieve these
-benefits, it is important that everyone in the team as well as potential
-external contributors are aware of and follow this convention. Within the
-Seedcase core team, we all use VS Code and the easy-to-use extension enables us
-to follow the Conventional Commits convention effortlessly.
+By using the Conventional Commits convention we aim to make our commit messages
+more consistent and informative. This will help to improve the readability of
+the commit history, facilitate the review process, and automate changelogs and
+release processes. This fits well with the open source philosophies we strive to
+follow. However, to achieve these benefits, it is important that everyone in the
+team as well as potential external contributors are aware of and follow this
+convention. Within the Seedcase core team, we all use VS Code and the
+easy-to-use extension enables us to follow the Conventional Commits convention
+effortlessly.
 
 Note that following a commit message convention alone doesn't ensure a clear
 project history. Following a commit convention that includes commit content and
